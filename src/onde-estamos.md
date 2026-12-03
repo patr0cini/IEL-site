@@ -17,13 +17,17 @@ lead: Será muito bem-vindo na Igreja Evangélica de Livramento.
   </section>
   <section aria-labelledby="form-title">
     <h2 id="form-title">Envie-nos uma mensagem</h2>
-    <p>Ao enviar, o seu programa de email abrirá uma nova mensagem para <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
-    <form class="contact-form" data-contact-form>
-      <div class="form-row"><div class="form-field"><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="given-name" required></div><div class="form-field"><label for="sobrenome">Sobrenome</label><input id="sobrenome" name="sobrenome" autocomplete="family-name" required></div></div>
+    <p>Escreva aqui e a sua mensagem chega-nos diretamente. Deixe o seu email para lhe respondermos.</p>
+    <form class="contact-form" action="https://formsubmit.co/ajax/{{ site.email }}" method="POST" data-contact-form>
+      <div class="form-field"><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name" required></div>
       <div class="form-field"><label for="email">Email</label><input id="email" type="email" name="email" autocomplete="email" required></div>
       <div class="form-field"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="6" required></textarea></div>
+      <input type="hidden" name="_subject" value="Mensagem do site — Igreja Evangélica de Livramento">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="form-honey">
       <button class="btn btn--primary" type="submit">Enviar</button>
-      <p class="form-confirmation" data-contact-confirmation hidden role="status">Obrigado pelo envio! O seu programa de email será aberto para concluir a mensagem.</p>
+      <p class="form-confirmation" data-contact-confirmation hidden role="status"></p>
     </form>
   </section>
 </div>
