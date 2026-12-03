@@ -11,7 +11,7 @@ lead: Será muito bem-vindo na Igreja Evangélica de Livramento.
     <ul class="contact-list">
       <li><strong>Morada</strong><a href="{{ site.address.mapsUrl }}" target="_blank" rel="noopener">{{ site.address.street }}<br>{{ site.address.postal }}</a></li>
       <li><strong>Email</strong><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-      <li><strong>Telefone</strong><a href="tel:+351{{ site.phone }}">{{ site.phoneDisplay }}</a><span class="contact-note">{{ site.phoneNote }}</span></li>
+      <li><strong>Telefone</strong><a href="tel:+351{{ site.phone }}">{{ site.phoneDisplay }}</a>{% if site.phoneNote %}<span class="contact-note">{{ site.phoneNote }}</span>{% endif %}</li>
     </ul>
     <p>Encontre também a igreja no <a href="{{ site.social.facebook }}" target="_blank" rel="noopener">Facebook</a> e no <a href="{{ site.social.youtube }}" target="_blank" rel="noopener">YouTube</a>.</p>
   </section>

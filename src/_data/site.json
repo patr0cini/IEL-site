@@ -6,9 +6,9 @@
   "url": "https://www.iel.pt",
   "lang": "pt-PT",
   "email": "info@iel.pt",
-  "phone": "961234567",
-  "phoneDisplay": "961 234 567",
-  "phoneNote": "Número a confirmar",
+  "phone": "927390319",
+  "phoneDisplay": "927 390 319",
+  "phoneNote": "",
   "address": {
     "street": "Largo das Courelas 8",
     "postal": "2665-001 Azueira",
@@ -30,7 +30,7 @@
     },
     {
       "title": "Reuniões de Oração",
-      "when": "Quartas-feiras"
+      "when": "Quartas-feiras às 10:00"
     }
   ],
   "values": [
