@@ -9,7 +9,7 @@ lead: Uma história de fé, serviço e presença na comunidade desde 1970.
 
 A Azueira é uma vila do concelho de Mafra, situada entre vinhedos e pomares, numa paisagem marcada pela fertilidade da terra e pela serenidade do Vale do Tejo. Com raízes muito antigas, foi povoada desde épocas pré-romanas, como testemunham vestígios arqueológicos encontrados na região.
 
-No século XIX, a Azueira foi elevada a vila e chegou mesmo a ser sede de concelho entre 1820 e 1855, integrando várias freguesias da região. Apesar das mudanças administrativas ao longo do tempo — incluindo a reorganização de 2013, que a integrou na União das Freguesias de Azueira e Sobral da Abelheira — a sua identidade própria permanece viva. Em 2001, recuperou oficialmente o estatuto de vila.
+No século XIX, a Azueira foi elevada a vila e chegou mesmo a ser sede de concelho entre 1820 e 1855, integrando várias freguesias da região. Apesar das mudanças administrativas ao longo do tempo, incluindo a reorganização de 2013 que a integrou na União das Freguesias de Azueira e Sobral da Abelheira, a sua identidade própria permanece viva. Em 2001, recuperou oficialmente o estatuto de vila.
 
 Hoje, a Azueira continua a ser uma terra de forte ligação à agricultura, especialmente à produção de vinho e fruta, mas também uma comunidade orgulhosa da sua história, das suas tradições e da sua fé. É neste contexto histórico e humano que a nossa igreja está inserida.
 
@@ -19,7 +19,7 @@ A história da Igreja Evangélica do Livramento começa em meados da década de 
 
 Com o apoio da Assembleias de Deus de Portugal, e assumindo grande parte das responsabilidades envolvidas, avançaram com a abertura de uma Casa de Oração. Paralelamente, Vitória Alves desenvolveu um intenso trabalho evangelístico, alcançando diversas famílias da freguesia e localidades vizinhas. Como fruto desse empenho, em dezembro de 1970 foi inaugurada a primeira Igreja Evangélica do Livramento, sob direção das Assembleias de Deus.
 
-Poucos anos depois, por volta de 1973, o espaço encontrava-se lotado, com uma frequência média de cerca de 90 pessoas — num contexto ainda marcado por baixos níveis de literacia e por limitações à liberdade religiosa, anteriores à implantação da democracia em 1974.
+Poucos anos depois, por volta de 1973, o espaço encontrava-se lotado, com uma frequência média de cerca de 90 pessoas, num contexto ainda marcado por baixos níveis de literacia e por limitações à liberdade religiosa, anteriores à implantação da democracia em 1974.
 
 Em dezembro da década de 1970, já de forma autónoma, a Igreja abriu novas instalações, onde permaneceu até 2001. Em 28 de abril de 1979, foi oficialmente constituída como associação religiosa, por escritura pública no Cartório Notarial de Torres Vedras.
 

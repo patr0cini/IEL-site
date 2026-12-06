@@ -2,24 +2,19 @@
 layout: layouts/page.njk
 title: Pequenos Grupos
 eyebrow: Ministérios
-lead: A comunhão não é um extra da vida cristã — é o caminho normal para crescermos à semelhança de Cristo.
+lead: Grupos de poucas pessoas que se juntam durante a semana para ler a Bíblia e orar.
 ---
 
-## Seguir Jesus juntos
+## Como funcionam
 
-Ninguém amadurece na fé sozinho. Os Pequenos Grupos são o lugar onde a igreja se torna próxima: um número reduzido de pessoas que se reúne com regularidade, numa casa, para viver o Evangelho no meio da vida real.
+Os Pequenos Grupos juntam poucas pessoas, com regularidade, na casa de alguém. É uma forma de nos conhecermos melhor do que é possível só ao domingo.
 
-Em cada encontro há espaço para:
+Num encontro normal, o grupo volta à mensagem de domingo e conversa sobre o que ela significa no dia a dia. Há tempo para orar uns pelos outros, para pôr a conversa em dia e, quando é preciso, para ajudar quem está perto. Também é um bom lugar para trazer amigos que ainda não conhecem Jesus.
 
-- **Aprofundar a Palavra** — reler e conversar sobre a mensagem pregada no domingo, deixando que ela toque a vida concreta de cada um.
-- **Orar uns pelos outros** — trazer diante de Deus as alegrias, as lutas e as necessidades do grupo.
-- **Partilhar a vida** — conhecer-se de verdade, criar amizade e caminhar juntos.
-- **Servir em conjunto** — cuidar dos que estão perto e dar testemunho de Cristo a quem ainda não O conhece.
+## Para quem
 
-## Um lugar para si
+Os grupos são para qualquer pessoa da igreja, seja qual for a idade ou a fase da vida. A ideia é estarmos presentes na vida uns dos outros, também quando as coisas correm mal, e ajudarmo-nos a carregar os fardos.
 
-Há lugar para todos, seja qual for a fase da vida. Aparecemos nos dias bons, nos dias difíceis e em todos os outros — para carregar os fardos uns dos outros e apontar sempre para Jesus.
+## Como participar
 
-## Quer juntar-se a um grupo?
-
-> Os locais, horários e contactos dos grupos serão partilhados em breve. Para saber como participar — ou se sente o desejo de ajudar a liderar um grupo — escreva-nos para [info@iel.pt](mailto:info@iel.pt).
+Os locais e os horários dos grupos vão ser divulgados em breve. Se quiser participar, ou ajudar a liderar um grupo, escreva para [info@iel.pt](mailto:info@iel.pt).
