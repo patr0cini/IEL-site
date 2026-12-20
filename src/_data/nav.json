@@ -26,6 +26,7 @@
     "children": [
       { "title": "Sugestões de Leitura", "url": "/recursos/sugestoes-de-leitura/" },
       { "title": "Devocional", "url": "/recursos/devocional/" },
+      { "title": "Fotos", "url": "/fotos/" },
       { "title": "Blog", "url": "/blog/" }
     ]
   },

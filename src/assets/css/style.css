@@ -1077,3 +1077,13 @@ a:hover { color: var(--accent-dark); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Fotos (mockup) */
+.photo-card__cover { position: relative; display: flex; align-items: flex-end; padding: 0.8rem; }
+.photo-card__cover--a { background: linear-gradient(135deg, #527487, #243943); }
+.photo-card__cover--b { background: linear-gradient(135deg, #7d9aa9, #36596b); }
+.photo-card__cover--c { background: linear-gradient(135deg, #a9bfca, #527487); }
+.photo-card__lock { background: rgba(255, 255, 255, 0.92); color: var(--ink); font-size: 0.8rem; font-weight: 600; padding: 0.25rem 0.6rem; border-radius: 2px; }
+.photo-card .card__body p { margin-bottom: 0.9rem; }
+.btn--small { padding: 0.5rem 1rem; font-size: 0.9rem; }
+.photo-note { margin-top: 2rem; color: var(--ink-soft); font-size: 0.95rem; }

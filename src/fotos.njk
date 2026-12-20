@@ -1,0 +1,36 @@
+---
+layout: layouts/page.njk
+title: Fotos
+eyebrow: Recursos
+lead: Fotografias dos momentos que vivemos juntos.
+permalink: /fotos/
+---
+
+{% if fotos.length %}
+<p>Os álbuns são só para a comunidade. Para abrir um álbum precisa da password desse evento. Se não a tem, peça-a ao secretariado: <a href="tel:+351{{ site.phone }}">{{ site.phoneDisplay }}</a> ou <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+
+<div class="card-grid photo-grid">
+  {% for e in fotos %}
+  <article class="card photo-card">
+    {% if e.capa %}
+    <div class="card__media photo-card__cover"><img src="{{ e.capa }}" alt="" loading="lazy"><span class="photo-card__lock">&#128274; Protegido</span></div>
+    {% else %}
+    <div class="card__media photo-card__cover photo-card__cover--{{ ['a','b','c'][loop.index0 % 3] }}" aria-hidden="true"><span class="photo-card__lock">&#128274; Protegido</span></div>
+    {% endif %}
+    <div class="card__body">
+      <h3><a href="{{ e.link }}" target="_blank" rel="noopener">{{ e.titulo }}</a></h3>
+      <p class="card__meta">{{ e.data }}{% if e.fotos %} · {{ e.fotos }} fotografias{% endif %}</p>
+      <p><a class="btn btn--primary btn--small" href="{{ e.link }}" target="_blank" rel="noopener">Abrir álbum</a></p>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+
+<p class="photo-note">Ao abrir um álbum, escreva a password para ver as fotografias e descarregar as que quiser, uma a uma ou a pasta inteira.</p>
+{% else %}
+<div class="empty-state">
+  <p class="eyebrow">Em breve</p>
+  <h2>Ainda não há álbuns publicados.</h2>
+  <p>Os álbuns dos eventos da igreja vão aparecer aqui, protegidos por password.</p>
+</div>
+{% endif %}
