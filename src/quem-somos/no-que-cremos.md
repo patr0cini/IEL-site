@@ -3,6 +3,8 @@ layout: layouts/page.njk
 title: No que Cremos
 eyebrow: Quem Somos
 lead: A nossa declaração de fé. Clique em cada ponto para ler; passe o rato sobre uma referência para ver o texto bíblico.
+banner: /assets/img/paginas/no-que-cremos.jpg
+bannerPos: center 18%
 ---
 
 <div class="creed-tools">
