@@ -1087,3 +1087,47 @@ a:hover { color: var(--accent-dark); }
 .photo-card .card__body p { margin-bottom: 0.9rem; }
 .btn--small { padding: 0.5rem 1rem; font-size: 0.9rem; }
 .photo-note { margin-top: 2rem; color: var(--ink-soft); font-size: 0.95rem; }
+
+/* ---------- Secção com foto de fundo (Horários) ---------- */
+
+.section--photo {
+  background:
+    linear-gradient(rgba(20, 28, 32, 0.66), rgba(20, 28, 32, 0.82)),
+    var(--section-img) center / cover no-repeat;
+  color: #fff;
+}
+.section--photo h2 { color: #fff; }
+.section--photo .section__eyebrow { color: rgba(255, 255, 255, 0.78); }
+.section--photo .schedule-grid {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+.section--photo .schedule-card {
+  background: rgba(20, 28, 32, 0.62);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.section--photo .schedule-card h3 { color: #fff; }
+.section--photo .schedule-card__when { color: #cfe3ee; }
+.section--photo .schedule-card__note { color: rgba(255, 255, 255, 0.72); }
+
+/* ---------- Cabeçalho de página com foto ---------- */
+
+.page-header--photo {
+  position: relative;
+  isolation: isolate;
+  border-bottom: 0;
+  padding-block: clamp(4rem, 10vw, 7.5rem);
+  background: var(--banner) var(--banner-pos, center) / cover no-repeat;
+  color: #fff;
+}
+.page-header--photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(rgba(20, 28, 32, 0.45), rgba(20, 28, 32, 0.72));
+}
+.page-header--photo h1 { color: #fff; }
+.page-header--photo .eyebrow { color: rgba(255, 255, 255, 0.8); }
+.page-header--photo .lead { color: rgba(255, 255, 255, 0.92); }

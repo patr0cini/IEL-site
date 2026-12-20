@@ -3,6 +3,8 @@ layout: layouts/page.njk
 title: Sobre
 eyebrow: Quem Somos
 lead: Uma comunidade que quer conhecer Deus e fazê-Lo conhecido.
+banner: /assets/img/paginas/sobre.jpg
+bannerPos: center 45%
 ---
 
 Somos uma igreja cristã localizada na vila do Livramento, freguesia da Azueira. Queremos conhecer Deus e fazê-Lo conhecido.
