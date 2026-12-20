@@ -4,7 +4,7 @@ title: Onde Estamos
 eyebrow: Visite-nos
 lead: Será muito bem-vindo na Igreja Evangélica de Livramento.
 banner: /assets/img/paginas/onde-estamos.jpg
-bannerPos: center 6%
+bannerPos: center 20%
 ---
 
 <div class="contact-grid">
