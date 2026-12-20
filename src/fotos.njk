@@ -7,7 +7,7 @@ permalink: /fotos/
 ---
 
 {% if fotos.length %}
-<p>Os álbuns são só para a comunidade. Para abrir um álbum precisa da password desse evento. Se não a tem, peça-a ao secretariado: <a href="tel:+351{{ site.phone }}">{{ site.phoneDisplay }}</a> ou <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+<p>Os álbuns são só para a comunidade. Para abrir um álbum precisa da palavra-passe desse evento. Se não a tem, peça-a ao secretariado: <a href="tel:+351{{ site.phone }}">{{ site.phoneDisplay }}</a> ou <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
 
 <div class="card-grid photo-grid">
   {% for e in fotos %}
@@ -26,11 +26,11 @@ permalink: /fotos/
   {% endfor %}
 </div>
 
-<p class="photo-note">Ao abrir um álbum, escreva a password para ver as fotografias e descarregar as que quiser, uma a uma ou a pasta inteira.</p>
+<p class="photo-note">Ao abrir um álbum, escreva a palavra-passe para ver as fotografias e descarregar as que quiser, uma a uma ou a pasta inteira.</p>
 {% else %}
 <div class="empty-state">
   <p class="eyebrow">Em breve</p>
   <h2>Ainda não há álbuns publicados.</h2>
-  <p>Os álbuns dos eventos da igreja vão aparecer aqui, protegidos por password.</p>
+  <p>Os álbuns dos eventos da igreja vão aparecer aqui, protegidos por palavra-passe.</p>
 </div>
 {% endif %}
