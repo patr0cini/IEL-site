@@ -3,6 +3,8 @@ layout: layouts/page.njk
 title: História
 eyebrow: Quem Somos
 lead: Uma história de fé, serviço e presença na comunidade desde 1970.
+banner: /assets/img/paginas/historia.jpg
+bannerPos: center 62%
 ---
 
 ## Azueira: terra de memória, fé e identidade

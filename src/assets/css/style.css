@@ -1131,3 +1131,7 @@ a:hover { color: var(--accent-dark); }
 .page-header--photo h1 { color: #fff; }
 .page-header--photo .eyebrow { color: rgba(255, 255, 255, 0.8); }
 .page-header--photo .lead { color: rgba(255, 255, 255, 0.92); }
+
+.section--photo .manifesto blockquote { color: #fff; text-shadow: 0 1px 14px rgba(0, 0, 0, 0.45); }
+.section--photo .manifesto blockquote strong { color: #fff; }
+.section--photo-quote { padding-block: clamp(5rem, 11vw, 8.5rem); }
