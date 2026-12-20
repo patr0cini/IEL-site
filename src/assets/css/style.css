@@ -317,7 +317,7 @@ a:hover { color: var(--accent-dark); }
   background:
     var(--hero-image, url("/assets/img/hero-poster.jpg"));
   background-size: cover;
-  background-position: center;
+  background-position: 38% center; /* mantém a cruz de pedra no centro em ecrãs estreitos */
 }
 
 /* vídeo de fundo, por baixo do véu escuro */
