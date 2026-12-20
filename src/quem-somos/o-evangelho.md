@@ -3,6 +3,8 @@ layout: layouts/page.njk
 title: O Evangelho
 eyebrow: No que cremos
 lead: O Evangelho é a boa-nova da graça de Deus que invade as trevas deste mundo.
+banner: /assets/img/paginas/evangelho.jpg
+bannerPos: center 3%
 ---
 
 É a grande narrativa da criação, da queda, da redenção e da consumação, ordenada por Deus e realizada através da vida, da morte, da ressurreição e da ascensão de Jesus Cristo. A crucificação de Cristo é o coração do Evangelho; a Sua ressurreição é o poder do Evangelho; a Sua ascensão é a glória do Evangelho.
