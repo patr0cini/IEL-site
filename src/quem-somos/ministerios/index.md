@@ -3,6 +3,8 @@ layout: layouts/page.njk
 title: Ministérios
 eyebrow: Quem Somos
 lead: Oportunidades para aprender, servir e crescer em comunidade.
+banner: /assets/img/paginas/ministerios.jpg
+bannerPos: center 45%
 ---
 
 <div class="card-grid ministry-grid">
