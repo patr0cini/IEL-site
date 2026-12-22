@@ -901,6 +901,22 @@ a:hover { color: var(--accent-dark); }
 }
 .book:last-child { border-bottom: 0; }
 
+/* Com capa: imagem à esquerda, texto à direita (como em abfaro.pt) */
+.book:has(.book__cover) {
+  display: grid;
+  grid-template-columns: clamp(5.5rem, 22vw, 8.5rem) minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 1.8rem);
+  align-items: start;
+}
+.book__cover { display: block; }
+.book__cover img {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  box-shadow: 0 6px 18px rgba(35, 55, 68, 0.22);
+}
+
+.book h3,
 .book h4 { margin-bottom: 0.2em; margin-top: 0; }
 
 .book__meta {
