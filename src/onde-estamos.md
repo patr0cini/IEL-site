@@ -36,5 +36,5 @@ bannerPos: center 20%
 
 <section class="map-section" aria-labelledby="mapa-title">
   <h2 id="mapa-title">Como chegar</h2>
-  <div class="embed embed--map"><iframe title="Mapa da Igreja Evangélica de Livramento" loading="lazy" src="https://www.google.com/maps?q=Largo%20das%20Courelas%208%2C%202665-001%20Azueira&output=embed"></iframe></div>
+  <div class="embed embed--map"><iframe title="Mapa da Igreja Evangélica de Livramento" loading="lazy" src="https://www.google.com/maps?q=Largo%20das%20Courelas%208%2C%202665-015%20Azueira&output=embed"></iframe></div>
 </section>
