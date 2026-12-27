@@ -30,5 +30,6 @@
       { "title": "Blog", "url": "/blog/" }
     ]
   },
+  { "title": "Calendário", "url": "/calendario/" },
   { "title": "Onde Estamos", "url": "/onde-estamos/" }
 ]

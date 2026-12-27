@@ -1,0 +1,45 @@
+---
+layout: layouts/page.njk
+title: Calendário
+eyebrow: Próximos eventos
+lead: Eventos da nossa igreja e outros em que vale a pena participar.
+description: "Próximos eventos e reuniões semanais da Igreja Evangélica de Livramento, na Azueira (Mafra)."
+permalink: /calendario/
+---
+
+{% set meses = eventos | eventosPorMes %}
+{% for mes in meses %}
+<section class="event-month" data-mes>
+  <h2>{{ mes.nome }}</h2>
+  {% for e in mes.eventos %}
+  <article class="event" data-ultimo-dia="{{ e.ultimoDia }}">
+    {% if e.imagem %}<img class="event__image" src="{{ e.imagem.src }}" alt="{{ e.imagem.alt }}" width="{{ e.imagem.largura }}" height="{{ e.imagem.altura }}">{% endif %}
+    <div class="event__date" aria-hidden="true"><span class="event__day">{{ e.dia }}</span><span class="event__month">{{ e.mesCurto }}</span></div>
+    <div>
+      <h3>{{ e.titulo }}</h3>
+      <p class="event__meta"><time datetime="{{ e.inicio }}">{{ e.quando }}</time>{% if e.hora %} · {{ e.hora }}{% endif %}{% if e.local %}<br>{{ e.local }}{% endif %}</p>
+      {% if e.descricao %}<p>{{ e.descricao }}</p>{% endif %}
+      {% if e.links %}<p class="event__links">{% for l in e.links %}<a href="{{ l.url }}" target="_blank" rel="noopener" aria-label="{{ l.texto }}: {{ e.titulo }}">{{ l.texto }}</a>{% endfor %}</p>{% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</section>
+{% endfor %}
+
+<div class="empty-state" data-sem-eventos{% if meses.length %} hidden{% endif %}>
+  <p class="eyebrow">Em breve</p>
+  <h2>Ainda não há eventos marcados.</h2>
+  <p>Os próximos eventos da igreja vão aparecer aqui. Entretanto, pode acompanhar-nos no <a href="{{ site.social.facebook }}" target="_blank" rel="noopener">Facebook</a>.</p>
+</div>
+
+<section aria-labelledby="semanais-title">
+  <h2 id="semanais-title">Todas as semanas</h2>
+  <ul class="contact-list">
+    {% for r in site.schedule %}
+    <li><strong>{{ r.title }}</strong><span>{{ r.when }}</span>{% if r.note %}<span class="contact-note">{{ r.note }}</span>{% endif %}</li>
+    {% endfor %}
+  </ul>
+  <a class="btn btn--primary" href="/onde-estamos/">Como chegar</a>
+</section>
+
+<script src="/assets/js/calendario.js?v={{ assets.calendario }}" defer></script>

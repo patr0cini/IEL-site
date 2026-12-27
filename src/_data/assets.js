@@ -20,4 +20,5 @@ export default {
   contact: versao("src/assets/js/contact.js"),
   hero: versao("src/assets/js/hero.js"),
   versiculos: versao("src/assets/js/versiculos.js"),
+  calendario: versao("src/assets/js/calendario.js"),
 };

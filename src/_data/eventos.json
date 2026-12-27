@@ -1,0 +1,19 @@
+[
+  {
+    "titulo": "for.ma.re",
+    "inicio": "2027-01-23",
+    "hora": "10:30 às 17:00 (entradas a partir das 9:30)",
+    "local": "A Casa da Cidade, Estrada da Circunvalação 1, 1800-136 Lisboa",
+    "descricao": "Conferência presencial para quem ensina e comunica o Evangelho, com palestras, entrevistas e workshops. Entre os oradores estão João Hipólito e Sandra Duarte Tavares.",
+    "imagem": {
+      "src": "/assets/img/eventos/formare-2027.jpg",
+      "alt": "Cartaz do for.ma.re, 23 de janeiro de 2027: transformados para formar, formados para transformar",
+      "largura": 1200,
+      "altura": 675
+    },
+    "links": [
+      { "texto": "Inscrições", "url": "https://www.eventbrite.pt/e/bilhetes-formare-2004317976021" },
+      { "texto": "Mais informação", "url": "https://acasadacidade.com/for-ma-re/" }
+    ]
+  }
+]

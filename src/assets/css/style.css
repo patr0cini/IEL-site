@@ -227,6 +227,7 @@ a:hover { color: var(--accent-dark); }
   background: none;
   border: 0;
   font-family: inherit;
+  white-space: nowrap;
   cursor: pointer;
 }
 
@@ -263,7 +264,7 @@ a:hover { color: var(--accent-dark); }
 .site-nav__sublink:hover,
 .site-nav__sublink.is-active { color: var(--accent); background: var(--accent-tint); }
 
-@media (max-width: 56rem) {
+@media (max-width: 62rem) {
   .nav-toggle { display: inline-flex; }
 
   .site-nav {
@@ -926,6 +927,50 @@ a:hover { color: var(--accent-dark); }
 }
 
 .book p:last-child { margin-bottom: 0; }
+
+/* ---------- Calendário ---------- */
+
+.event-month { margin-bottom: 3rem; }
+.event-month > h2 { margin-bottom: 0.4em; }
+
+.event {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 1.8rem);
+  align-items: start;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+.event:last-child { border-bottom: 1px solid var(--line); }
+
+.event__image { grid-column: 1 / -1; width: 100%; border-radius: 2px; }
+
+.event__date {
+  padding: 0.7rem 0.3rem;
+  text-align: center;
+  background: var(--accent-tint);
+  border-radius: 2px;
+}
+.event__day {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.9rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+.event__month {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-dark);
+}
+
+.event h3 { margin: 0 0 0.25em; }
+.event__meta { margin-bottom: 0.6em; font-size: 0.95rem; font-weight: 600; color: var(--accent-dark); }
+.event__links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; font-weight: 600; }
+.event p:last-child { margin-bottom: 0; }
 
 /* ---------- Contactos ---------- */
 

@@ -1,4 +1,5 @@
 import { interpretar } from "./tools/referencias.js";
+import { eventosPorMes } from "./tools/eventos.js";
 
 const escaparHtml = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
@@ -43,6 +44,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("dateDisplay", (date) => new Intl.DateTimeFormat("pt-PT", {
     day: "2-digit", month: "long", year: "numeric",
   }).format(date));
+
+  // Eventos de src/_data/eventos.json: só os que ainda não passaram, por mês.
+  eleventyConfig.addFilter("eventosPorMes", (eventos) => eventosPorMes(eventos));
 
   return {
     dir: {
