@@ -5,9 +5,12 @@
 //     "titulo": "Nome do evento",
 //     "inicio": "2027-01-31",      obrigatório, AAAA-MM-DD
 //     "fim": "2027-02-02",         opcional, para eventos de vários dias
+//     "quando": "Domingos, a partir de 14 de fevereiro",   opcional, substitui a data por extenso
+//     "visivelAte": "2027-03-28",  opcional, último dia em que aparece (cursos de várias semanas)
 //     "hora": "15:00",             opcional
 //     "local": "Onde é",           opcional
-//     "descricao": "Uma frase.",   opcional
+//     "descricao": "Uma frase.",   opcional (ou ["Parágrafo 1", "Parágrafo 2"])
+//     "destaque": "Inscrições até…", opcional, frase a negrito
 //     "imagem": {                  opcional, cartaz (ficheiro em src/assets/img/eventos/)
 //       "src": "/assets/img/eventos/nome.jpg", "alt": "O que mostra", "largura": 1200, "altura": 675
 //     },
@@ -39,17 +42,20 @@ export function eventosPorMes(eventos, hoje = hojeEmLisboa()) {
   const proximos = eventos
     .map((e) => {
       const inicio = lerData(e.inicio, e.titulo);
-      const ultimoDia = e.fim || e.inicio;
-      const fim = lerData(ultimoDia, e.titulo);
+      const diaFim = e.fim || e.inicio;
+      const fim = lerData(diaFim, e.titulo);
+      const ultimoDia = e.visivelAte || diaFim;
+      lerData(ultimoDia, e.titulo);
       if (fim < inicio) throw new Error(`eventos.json: o fim é antes do início no evento "${e.titulo}"`);
 
       const diaCompleto = { weekday: "long", day: "numeric", month: "long" };
-      const quando = ultimoDia === e.inicio
+      const quando = e.quando || (diaFim === e.inicio
         ? maiuscula(formatar(inicio, diaCompleto))
-        : `De ${formatar(inicio, diaCompleto)} a ${formatar(fim, diaCompleto)}`;
+        : `De ${formatar(inicio, diaCompleto)} a ${formatar(fim, diaCompleto)}`);
 
       return {
         ...e,
+        descricao: [].concat(e.descricao || []),
         ultimoDia,
         quando,
         dia: formatar(inicio, { day: "numeric" }),

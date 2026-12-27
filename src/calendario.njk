@@ -18,7 +18,8 @@ permalink: /calendario/
     <div>
       <h3>{{ e.titulo }}</h3>
       <p class="event__meta"><time datetime="{{ e.inicio }}">{{ e.quando }}</time>{% if e.hora %} · {{ e.hora }}{% endif %}{% if e.local %}<br>{{ e.local }}{% endif %}</p>
-      {% if e.descricao %}<p>{{ e.descricao }}</p>{% endif %}
+      {% for p in e.descricao %}<p>{{ p }}</p>{% endfor %}
+      {% if e.destaque %}<p><strong>{{ e.destaque }}</strong></p>{% endif %}
       {% if e.links %}<p class="event__links">{% for l in e.links %}<a href="{{ l.url }}" target="_blank" rel="noopener" aria-label="{{ l.texto }}: {{ e.titulo }}">{{ l.texto }}</a>{% endfor %}</p>{% endif %}
     </div>
   </article>

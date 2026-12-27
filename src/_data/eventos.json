@@ -12,8 +12,34 @@
       "altura": 675
     },
     "links": [
-      { "texto": "Inscrições", "url": "https://www.eventbrite.pt/e/bilhetes-formare-2004317976021" },
-      { "texto": "Mais informação", "url": "https://acasadacidade.com/for-ma-re/" }
+      {
+        "texto": "Inscrições",
+        "url": "https://www.eventbrite.pt/e/bilhetes-formare-2004317976021"
+      },
+      {
+        "texto": "Mais informação",
+        "url": "https://acasadacidade.com/for-ma-re/"
+      }
     ]
+  },
+  {
+    "titulo": "Curso para Casais",
+    "inicio": "2027-02-14",
+    "visivelAte": "2027-04-04",
+    "quando": "Domingos, a partir de 14 de fevereiro",
+    "hora": "20:30",
+    "local": "Online",
+    "descricao": [
+      "Sete sessões para cuidar do casamento, com ideias práticas para aplicar em casa. O curso assenta em princípios cristãos e está aberto a todos os casais, com ou sem fé, juntos há pouco ou há muitos anos. As conversas são só a dois: ninguém partilha a sua vida com o grupo.",
+      "Vamos falar de comunicação, conflitos, perdão, família de origem, sexualidade e de como mostrar amor no dia a dia.",
+      "A última sessão é a 4 de abril. No Domingo de Páscoa, 28 de março, não há sessão."
+    ],
+    "destaque": "As inscrições abrem a 10 de janeiro, através de um formulário online.",
+    "imagem": {
+      "src": "/assets/img/eventos/curso-para-casais.jpg",
+      "alt": "Curso para Casais: navegar juntos a vida de casados. Sete sessões online, aos domingos às 20:30, a partir de 14 de fevereiro. Fotografia de um casal a conversar num banco.",
+      "largura": 1600,
+      "altura": 900
+    }
   }
 ]
