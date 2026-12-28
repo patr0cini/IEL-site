@@ -1,0 +1,51 @@
+---
+layout: layouts/page.njk
+title: Curso para Casais
+eyebrow: Curso online
+lead: Sete sessões online, aos domingos às 20:30, a partir de 14 de fevereiro.
+description: "Curso para Casais da Igreja Evangélica de Livramento: temas, datas, vídeo e inscrições. Sete sessões online, aos domingos às 20:30, a partir de 14 de fevereiro de 2027."
+permalink: /curso-para-casais/
+---
+
+<img class="event__image" src="/assets/img/eventos/curso-para-casais.jpg" alt="" width="1600" height="900">
+
+<p>O Curso para Casais ajuda-vos a parar, conversar e cuidar do vosso casamento. São sete sessões com ideias práticas, que podem começar a usar em casa logo nessa semana.</p>
+
+<h2>Vejam o vídeo</h2>
+<div class="embed">
+  <iframe title="Vídeo de apresentação do Curso para Casais" src="https://www.youtube-nocookie.com/embed/{{ cursoCasais.video }}?rel=0&amp;hl=pt-PT" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<p class="contact-note">Pouco mais de um minuto, em inglês, com legendas em português. Vídeo: Alpha Portugal.</p>
+
+<h2>Para quem é</h2>
+<p>Para todos os casais, juntos há poucos meses ou há muitos anos, quer a relação esteja bem, quer esteja a passar por um momento difícil. O curso assenta em princípios cristãos, mas não é preciso ter fé nem frequentar uma igreja para participar.</p>
+
+<h2>Os temas</h2>
+<ul>
+  {% for tema in cursoCasais.temas %}<li>{{ tema }}</li>
+  {% endfor %}
+</ul>
+
+<h2>Como funciona</h2>
+<p>As sessões são online, aos domingos às 20:30. Cada uma tem um tema e momentos para conversarem a dois. Essas conversas ficam só entre vocês: ninguém tem de partilhar a sua vida com o grupo.</p>
+
+<h2>As datas</h2>
+<ul>
+  {% for data in cursoCasais.datas %}<li>{{ data }}</li>
+  {% endfor %}
+</ul>
+<p>No Domingo de Páscoa, 28 de março, não há sessão.</p>
+
+<div class="empty-state" data-inscricao-fechada>
+  <h2>As inscrições abrem a {{ cursoCasais.abreTexto }}.</h2>
+  <p>Nesse dia, a ligação para o formulário aparece aqui. Se tiverem alguma dúvida, escrevam para <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+  <noscript><p><a href="{{ cursoCasais.formulario }}">Formulário de inscrição</a></p></noscript>
+</div>
+
+<section data-inscricao data-abre="{{ cursoCasais.abre }}" aria-labelledby="inscricao-title" hidden>
+  <h2 id="inscricao-title">Façam a vossa inscrição</h2>
+  <p>Basta uma inscrição por casal, com o nome, o apelido e o email de cada um. Depois de enviarem, recebem um email de confirmação.</p>
+  <p><a class="btn btn--primary" href="{{ cursoCasais.formulario }}">Abrir o formulário</a></p>
+  <p>O formulário abre no Microsoft Forms e não precisam de ter conta. Se tiverem alguma dúvida, escrevam para <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+</section>
+<script src="/assets/js/inscricao.js?v={{ assets.inscricao }}" defer></script>

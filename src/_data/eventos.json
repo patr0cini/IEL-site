@@ -34,12 +34,19 @@
       "Vamos falar de comunicação, conflitos, perdão, família de origem, sexualidade e de como mostrar amor no dia a dia.",
       "A última sessão é a 4 de abril. No Domingo de Páscoa, 28 de março, não há sessão."
     ],
-    "destaque": "As inscrições abrem a 10 de janeiro, através de um formulário online.",
+    "destaque": "Inscrições a partir de 10 de janeiro.",
     "imagem": {
       "src": "/assets/img/eventos/curso-para-casais.jpg",
       "alt": "Curso para Casais: navegar juntos a vida de casados. Sete sessões online, aos domingos às 20:30, a partir de 14 de fevereiro. Fotografia de um casal a conversar num banco.",
       "largura": 1600,
       "altura": 900
-    }
+    },
+    "links": [
+      {
+        "texto": "Saber mais",
+        "url": "/curso-para-casais/",
+        "botao": true
+      }
+    ]
   }
 ]

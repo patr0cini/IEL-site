@@ -21,4 +21,5 @@ export default {
   hero: versao("src/assets/js/hero.js"),
   versiculos: versao("src/assets/js/versiculos.js"),
   calendario: versao("src/assets/js/calendario.js"),
+  inscricao: versao("src/assets/js/inscricao.js"),
 };

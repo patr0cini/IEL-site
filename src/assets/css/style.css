@@ -1019,6 +1019,11 @@ a:hover { color: var(--accent-dark); }
 .form-confirmation { margin-top: 1rem; color: var(--accent); font-weight: 600; }
 .form-confirmation--error { color: #a3382f; }
 .form-honey { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+
+/* inscrição no Curso para Casais */
+.page-body > .event__image { margin-bottom: 2.5rem; }
+[data-inscricao-fechada] { margin-top: 3rem; }
+
 .map-section { margin-top: clamp(3rem, 6vw, 5rem); }
 
 @media (max-width: 34rem) { .form-row { grid-template-columns: 1fr; gap: 0; } }
